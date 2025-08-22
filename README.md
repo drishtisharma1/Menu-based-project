@@ -200,7 +200,7 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Built by
 
-Hardik Gothwal
+Drishti Sharma
 
 ---
 
